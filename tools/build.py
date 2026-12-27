@@ -14,10 +14,10 @@ KW = ", ".join(KEYWORDS)
 WA = "https://wa.me/19495292500?text=Hello%20Mr.%20Altahawi%2C%20I%20would%20like%20to%20discuss%20a%20cross-border%20matter."
 
 LOGO = '''<svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true" fill="none">
-<path d="M6 15 L20 5 L34 15 Z" stroke="#8b93ff" stroke-width="2" stroke-linejoin="round"/>
-<rect x="10.5" y="19" width="5" height="14" fill="#ededed"/>
-<rect x="24.5" y="19" width="5" height="14" fill="#ededed"/>
-<rect x="7" y="35" width="26" height="2" fill="#8b93ff"/>
+<path d="M6 15 L20 5 L34 15 Z" stroke="#1d4ed8" stroke-width="2" stroke-linejoin="round"/>
+<rect x="10.5" y="19" width="5" height="14" fill="currentColor"/>
+<rect x="24.5" y="19" width="5" height="14" fill="currentColor"/>
+<rect x="7" y="35" width="26" height="2" fill="#7a2e3c"/>
 </svg>'''
 
 WA_ICON = '<svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.26.59 4.46 1.71 6.4L3.2 28.8l6.58-1.67a12.74 12.74 0 0 0 6.22 1.6h.01c7.06 0 12.79-5.74 12.79-12.8 0-3.42-1.33-6.63-3.75-9.05a12.72 12.72 0 0 0-9.05-3.68zm0 23.36h-.01a10.6 10.6 0 0 1-5.4-1.48l-.39-.23-4.02 1.02 1.07-3.92-.25-.4a10.55 10.55 0 0 1-1.63-5.65c0-5.86 4.77-10.63 10.64-10.63 2.84 0 5.51 1.11 7.52 3.12a10.57 10.57 0 0 1 3.11 7.52c0 5.87-4.77 10.65-10.64 10.65zm5.83-7.97c-.32-.16-1.89-.93-2.18-1.04-.29-.11-.5-.16-.72.16-.21.32-.82 1.04-1.01 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.9-1.78-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.62-.52-.54-.72-.55l-.61-.01c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66 0 1.57 1.14 3.08 1.3 3.29.16.21 2.25 3.44 5.45 4.82.76.33 1.36.53 1.82.67.77.24 1.46.21 2.01.13.61-.09 1.89-.77 2.16-1.52.27-.75.27-1.38.19-1.52-.08-.13-.29-.21-.61-.37z"/></svg>'
@@ -492,14 +492,14 @@ HOME_DESC = ("Andy Altahawi: two disciplines, one organized practice. A cross-bo
 
 EXCHANGE_WALL = '''<div class="exchange-wall" aria-hidden="true">
 \t\t<svg class="ew-far" viewBox="0 0 1440 240" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg">
-\t\t\t<g fill="#181818">
+\t\t\t<g fill="#e4e6ea">
 \t\t\t\t<rect x="-40" y="150" width="360" height="90"/><rect x="-20" y="118" width="300" height="34"/>
 \t\t\t\t<rect x="1150" y="140" width="330" height="100"/><rect x="1180" y="106" width="270" height="36"/>
 \t\t\t\t<rect x="360" y="170" width="130" height="70"/><rect x="960" y="164" width="150" height="76"/>
 \t\t\t</g>
 \t\t</svg>
 \t\t<svg class="ew-near" viewBox="0 0 1440 240" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
-\t\t\t<g fill="#1f1f1f">
+\t\t\t<g fill="#d6d9de">
 \t\t\t\t<rect x="380" y="228" width="680" height="12"/><rect x="400" y="218" width="640" height="12"/><rect x="420" y="208" width="600" height="12"/>
 \t\t\t\t<rect x="452" y="96" width="26" height="116"/><rect x="446" y="90" width="38" height="8"/><rect x="448" y="204" width="34" height="8"/>
 \t\t\t\t<rect x="530" y="96" width="26" height="116"/><rect x="524" y="90" width="38" height="8"/><rect x="526" y="204" width="34" height="8"/>
@@ -513,7 +513,7 @@ EXCHANGE_WALL = '''<div class="exchange-wall" aria-hidden="true">
 \t\t\t\t<path d="M420 74 L738 8 L1056 74 Z"/>
 \t\t\t\t<rect x="330" y="150" width="106" height="90"/><rect x="1040" y="150" width="106" height="90"/>
 \t\t\t</g>
-\t\t\t<path d="M420 74 L738 8 L1056 74" fill="none" stroke="#8b93ff" stroke-width="2" opacity="0.5"/>
+\t\t\t<path d="M420 74 L738 8 L1056 74" fill="none" stroke="#7a2e3c" stroke-width="2" opacity="0.55"/>
 \t\t</svg>
 \t</div>'''
 
