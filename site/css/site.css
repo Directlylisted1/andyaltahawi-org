@@ -204,9 +204,10 @@ p, li { text-wrap: pretty; }
 }
 .hero .container { position: relative; z-index: 2; }
 .hero h1 {
-	font-size: 60px; line-height: 60px; font-weight: 700;
+	font-size: 60px; line-height: 60px; font-weight: 800;
 	max-width: 680px;
-	background: linear-gradient(90deg, #1d4ed8, #7a2e3c);
+	background: linear-gradient(100deg, #16389c 0%, #1d4ed8 34%, #6d28d9 64%, #7a2e3c 100%);
+	filter: drop-shadow(0 2px 0 rgba(23, 25, 29, 0.18)) drop-shadow(0 10px 22px rgba(29, 78, 216, 0.25));
 	-webkit-background-clip: text; background-clip: text;
 	color: transparent;
 	margin-bottom: var(--s-300);
@@ -238,8 +239,9 @@ p, li { text-wrap: pretty; }
 .section-raise { background: var(--bg-raise); }
 .section-head { max-width: 680px; margin-bottom: var(--s-600); }
 .section-head h2, .cta-band h2, .entry h2 {
-	font-weight: 700;
-	background: linear-gradient(90deg, #1d4ed8, #7a2e3c);
+	font-weight: 800;
+	background: linear-gradient(100deg, #16389c 0%, #1d4ed8 40%, #6d28d9 72%, #7a2e3c 100%);
+	filter: drop-shadow(0 1px 0 rgba(23, 25, 29, 0.14)) drop-shadow(0 6px 14px rgba(29, 78, 216, 0.16));
 	-webkit-background-clip: text; background-clip: text;
 	color: transparent;
 	width: fit-content;
@@ -350,9 +352,10 @@ p, li { text-wrap: pretty; }
 /* ---------- Page (inner) ---------- */
 .page-hero { padding: 176px 0 var(--s-600); border-bottom: 1px solid var(--line-soft); }
 .page-hero h1 {
-	font-size: 48px; line-height: 48px; font-weight: 700;
+	font-size: 48px; line-height: 48px; font-weight: 800;
 	max-width: 680px;
-	background: linear-gradient(90deg, #1d4ed8, #7a2e3c);
+	background: linear-gradient(100deg, #16389c 0%, #1d4ed8 34%, #6d28d9 64%, #7a2e3c 100%);
+	filter: drop-shadow(0 2px 0 rgba(23, 25, 29, 0.18)) drop-shadow(0 8px 18px rgba(29, 78, 216, 0.22));
 	-webkit-background-clip: text; background-clip: text;
 	color: transparent;
 }

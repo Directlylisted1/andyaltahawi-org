@@ -258,7 +258,7 @@ def head(slug, title, desc, canonical, og_image=None):
 \t<link rel="icon" type="image/svg+xml" href="/favicon.svg">
 \t<link rel="preconnect" href="https://fonts.googleapis.com">
 \t<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-\t<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+\t<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 \t<link rel="stylesheet" href="/css/site.css">
 \t{json_ld(slug)}'''
 
