@@ -652,7 +652,7 @@ def home_page():
 \t\t\t<div class="era-grid">
 {eras}
 \t\t\t</div>
-\t\t\t<p class="reveal" style="margin-top:48px;"><a class="btn btn-ghost" href="/capital-markets-history/">Read the full capital markets history</a></p>
+\t\t\t<p class="reveal" style="margin-top:24px;"><a class="btn btn-ghost" href="/capital-markets-history/">Read the full capital markets history</a></p>
 \t\t</div>
 \t</section>
 
@@ -666,7 +666,7 @@ def home_page():
 \t\t\t<div class="grid grid-3">
 {steps}
 \t\t\t</div>
-\t\t\t<p class="reveal" style="margin-top:48px;"><a class="btn btn-ghost" href="/direct-exchange-listings/">How direct listings work</a></p>
+\t\t\t<p class="reveal" style="margin-top:24px;"><a class="btn btn-ghost" href="/direct-exchange-listings/">How direct listings work</a></p>
 \t\t</div>
 \t</section>
 
